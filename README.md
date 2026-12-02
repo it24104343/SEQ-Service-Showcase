@@ -1,6 +1,6 @@
 # SEQ Services — Commercial & Specialist Cleaning Platform
 
-![SEQ Services Preview](./seq-project.jpg)
+![SEQ Services Preview](./seq-project.png)
 
 A modern, responsive commercial web platform developed for **SEQ Services** (Queensland, Australia), showcasing their comprehensive commercial, construction, bio-remediation, and residential cleaning solutions with streamlined client inquiry workflows.
 
